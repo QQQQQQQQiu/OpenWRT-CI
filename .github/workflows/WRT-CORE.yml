@@ -125,7 +125,7 @@ jobs:
       - name: Clone Code
         id: clone-code
         run: |
-          git clone --depth=1 --branch $WRT_BRANCH $WRT_REPO ./wrt/
+          git clone --branch $WRT_BRANCH $WRT_REPO ./wrt/
           ls -la
           cd ./wrt/
           
