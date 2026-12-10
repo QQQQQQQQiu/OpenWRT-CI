@@ -125,11 +125,12 @@ jobs:
       - name: Clone Code
         id: clone-code
         run: |
-          git clone --depth=1 --single-branch --branch $WRT_BRANCH $WRT_REPO ./wrt/
-
+          git clone --depth=1 --branch $WRT_BRANCH $WRT_REPO ./wrt/
+          ls -la
           cd ./wrt/
           
           # 指定commit
+          ls -la
           git checkout cceec9d4c72940153449715cee02ab9056fd5b94
           
           WRT_HASH=$(git rev-parse HEAD)
